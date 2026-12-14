@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phpdeals.github.io/aeogen-ai-search-visibility-tracking-software-php-script/sitemap.xml
